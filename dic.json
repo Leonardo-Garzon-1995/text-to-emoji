@@ -1,0 +1,151 @@
+
+[
+    {
+    "emojiChar": "👋",
+    "emojiName": "wave",
+    "meanings": [
+        "hello",
+        "goodbye",
+        "hi",
+        "bye",
+        "wave",
+        "hey"
+        ]
+    },
+    {
+    "emojiChar": "👍",
+    "emojiName": "thumbsup",
+    "meanings": [
+        "okay",
+        "yes",
+        "agree"
+        ]
+    },
+    {
+    "emojiChar": "👎",
+    "emojiName": "thumbsdown",
+    "meanings": [
+        "no",
+        "disagree"
+        ]
+    },
+    {
+    "emojiChar": "👀",
+    "emojiName": "eyes",
+    "meanings": [
+        "look",
+        "see",
+        "watch",
+        "glance",
+        "eyes",
+        "gaze",
+        "stare"
+        ]
+    },
+    {
+    "emojiChar": "❤️",
+    "emojiName": "heart",
+    "meanings": [
+        "love",
+        "like",
+        "heart",
+        "affection"
+        ]
+    },
+    {
+    "emojiChar": "😒",
+    "emojiName": "unamused",
+    "meanings": [
+        "unamused",
+        "indifferent",
+        "uninterested"
+        ]
+    },
+    {
+    "emojiChar": "😇",
+    "emojiName": "innocent",
+    "meanings": [
+        "innocent",
+        "naive"
+        ]
+    },
+    {
+    "emojiChar": "👽",
+    "emojiName": "alien",
+    "meanings": [
+        "alien",
+        "extraterrestrial"
+        ]
+    },
+    {
+    "emojiChar": "❌",
+    "emojiName": "cross",
+    "meanings": [
+        "cross",
+        "cancel",
+        "delete",
+        "remove",
+        "error",
+        "wrong"
+        ]
+    },
+    {
+    "emojiChar": "😄",
+    "emojiName": "smile",
+    "meanings": [
+        "smile",
+        "laugh",
+        "happy",
+        "glad"
+        ]
+    },
+    {
+    "emojiChar": "😡",
+    "emojiName": "angry",
+    "meanings": [
+        "angry",
+        "mad",
+        "annoyed",
+        "frustrated"
+        ]
+    },
+    {
+    "emojiChar": "😔",
+    "emojiName": "sad",
+    "meanings": [
+        "sad",
+        "unhappy",
+        "depressed"
+        ]
+    },
+    {
+    "emojiChar": "🙈",
+    "emojiName": "monkey",
+    "meanings": [
+        "monkey",
+        "silly",
+        "funny"
+        ]
+    },
+    {
+    "emojiChar": "😭",
+    "emojiName": "cry",
+    "meanings": [
+        "cry",
+        "tear",
+        "weep"
+        ]
+    },
+    {
+    "emojiChar": "🤕",
+    "emojiName": "sick",
+    "meanings": [
+        "sick",
+        "ill",
+        "injured",
+        "unwell",
+        "hurt",
+        "sore"
+        ]
+    }
+]
